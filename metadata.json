@@ -1,0 +1,6 @@
+{
+  "name": "TA Technologies",
+  "description": "World-class AI software company building intelligent assistants, automation, and developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
